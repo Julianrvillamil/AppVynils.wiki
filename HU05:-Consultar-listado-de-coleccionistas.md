@@ -1,4 +1,3 @@
-# HU05: Consultar listado de coleccionistas
 **Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar el que más me interese.**
 
 ## Tareas:
