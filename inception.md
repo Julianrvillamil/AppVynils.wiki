@@ -25,4 +25,4 @@ Describan cuál será la metodología o mecánica de trabajo que tendrán a lo l
 * Cumplimiento de tareas: Se establecerán fechas límite claras para cada tarea, y se realizará un seguimiento regular durante las reuniones para asegurar que todos estén al día y que se resuelvan posibles impedimentos.
 ***
 # Enlace reunión
-[Video reunión](https://drive.google.com/file/d/1AG988xF1IXfGoEFWY_a1xndLlZEyefMU/view?usp=sharing)
+[Video reunión](https://youtu.be/z1YI3ZBoq40)
