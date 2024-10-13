@@ -23,3 +23,4 @@
 2. Realizar pruebas para garantizar que la interfaz y la integración con la API funcionen adecuadamente bajo diferentes escenarios (errores de red, coleccionistas sin información, etc.).
 
 # Mockup
+[HU05_Mockup](https://www.figma.com/design/fYpBbbGhOBTcCBnHxCcrII/Vinilos?node-id=19-947&t=G4BQvZohwxrU6u2e-4)
