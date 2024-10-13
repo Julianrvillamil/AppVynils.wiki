@@ -24,5 +24,5 @@ Describan cuál será la metodología o mecánica de trabajo que tendrán a lo l
 * Gestión de tareas: Utilizaremos herramientas de gestión de proyectos como Jira o Github para asignar y seguir el progreso de las tareas. Cada miembro actualizará el estado de sus tareas al final de cada semana.
 * Cumplimiento de tareas: Se establecerán fechas límite claras para cada tarea, y se realizará un seguimiento regular durante las reuniones para asegurar que todos estén al día y que se resuelvan posibles impedimentos.
 ***
-
-
+# Enlace reunión
+[Video reunión](https://drive.google.com/file/d/1AG988xF1IXfGoEFWY_a1xndLlZEyefMU/view?usp=sharing)
