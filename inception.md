@@ -1,9 +1,9 @@
 # Contrato
 Contrato
-* Julian Arturo Roa Villamil - [ja.roav1@uniandes.edu](mailto:ja.roav1@uniandes.edu).co
+* Julian Arturo Roa Villamil - [ja.roav1@uniandes.edu](mailto:ja.roav1@uniandes.edu.co)
 * Leonel Fonseca Ochoa - [n.fonsecao@uniandes.edu.co](mailto:n.fonsecao@uniandes.edu.co)
-* Nicolas Ibarra - [n.ibarra@uniandes.edu](mailto:n.ibarra@uniandes.edu).co
-* Sergio Mena Zamora - [s.menaz@uniandes.edu](mailto:s.menaz@uniandes.edu).co
+* Nicolas Ibarra - [n.ibarra@uniandes.edu](mailto:n.ibarra@uniandes.edu.co)
+* Sergio Mena Zamora - [s.menaz@uniandes.edu](mailto:s.menaz@uniandes.edu.co)
 
 
 Definan cinco (5) acuerdos - compromisos (generales) que apoyen el funcionamiento y acciones sociales requeridas para gestionar las actividades del equipo, promuevan la colaboración, mantengan las relaciones de trabajo eficaces entre los miembros y aseguren el trabajo productivo, cumplimiento de tareas, responsabilidades y/o tiempos (Ejemplo: Llegaremos 5 minutos antes de las reuniones acordadas, para asegurar la puntualidad).
