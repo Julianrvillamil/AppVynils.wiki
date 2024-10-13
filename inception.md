@@ -1,0 +1,28 @@
+# Contrato
+Contrato
+* Julian Arturo Roa Villamil - [ja.roav1@uniandes.edu](mailto:ja.roav1@uniandes.edu).co
+* Leonel Fonseca Ochoa - [n.fonsecao@uniandes.edu.co](mailto:n.fonsecao@uniandes.edu.co)
+* Nicolas Ibarra - [n.ibarra@uniandes.edu](mailto:n.ibarra@uniandes.edu).co
+* Sergio Mena Zamora - [s.menaz@uniandes.edu](mailto:s.menaz@uniandes.edu).co
+
+
+Definan cinco (5) acuerdos - compromisos (generales) que apoyen el funcionamiento y acciones sociales requeridas para gestionar las actividades del equipo, promuevan la colaboración, mantengan las relaciones de trabajo eficaces entre los miembros y aseguren el trabajo productivo, cumplimiento de tareas, responsabilidades y/o tiempos (Ejemplo: Llegaremos 5 minutos antes de las reuniones acordadas, para asegurar la puntualidad).
+
+
+* Puntualidad: Llegaremos 5 minutos antes de las reuniones acordadas para asegurar la puntualidad y comenzar a tiempo.
+* Comunicación constante: Mantendremos una comunicación activa y abierta a través de un canal designado (como un grupo de WhatsApp o Slack) para resolver dudas y compartir avances diariamente.
+* Respeto por los tiempos de trabajo: Cada miembro se compromete a cumplir con los plazos establecidos y a avisar con anticipación si no puede cumplir con una tarea.
+* Participación equitativa: Todos los integrantes se comprometen a participar en las discusiones y decisiones del equipo, asegurando que todas las voces sean escuchadas y valoradas.
+* Evaluación y retroalimentación: Realizaremos reuniones quincenales para evaluar el progreso del proyecto y dar retroalimentación constructiva entre los miembros del equipo.
+
+
+Describan cuál será la metodología o mecánica de trabajo que tendrán a lo largo del curso. Establezcan: la frecuencia de las reuniones, los días, la hora, lugar, forma de gestionar y asegurar la realización de las tareas y el cumplimiento de estas.
+
+
+* Frecuencia de reuniones: Tendremos reuniones semanales los martes a las 18:00 PM hora Colombia 19:00 PM hora México.
+* Lugar: Las reuniones se llevarán a cabo en la sala de conferencias de slack.
+* Gestión de tareas: Utilizaremos herramientas de gestión de proyectos como Jira o Github para asignar y seguir el progreso de las tareas. Cada miembro actualizará el estado de sus tareas al final de cada semana.
+* Cumplimiento de tareas: Se establecerán fechas límite claras para cada tarea, y se realizará un seguimiento regular durante las reuniones para asegurar que todos estén al día y que se resuelvan posibles impedimentos.
+***
+
+
