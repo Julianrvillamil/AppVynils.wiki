@@ -17,3 +17,7 @@
 ### Pruebas:
 1. **Pruebas de la actualización del listado** para verificar que el track se muestra en pantalla correctamente después de ser asociado al álbum.
 2. Realizar pruebas de funcionalidad para asegurar que el refresco del listado se maneje sin errores bajo diferentes escenarios.
+
+### Mockup
+
+[HU08-Mockup](https://www.figma.com/design/fYpBbbGhOBTcCBnHxCcrII/Vinilos?node-id=78-470&t=G4BQvZohwxrU6u2e-4)
