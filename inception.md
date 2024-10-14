@@ -26,3 +26,7 @@ Describan cuál será la metodología o mecánica de trabajo que tendrán a lo l
 ***
 # Enlace reunión
 [Video reunión](https://youtu.be/z1YI3ZBoq40)
+
+## Historias de Usuario
+
+[HU05]()
