@@ -22,3 +22,4 @@
   - Pantalla de mockup para consultar info detallada de album.
 
 ### Mockup
+[HU02-Mockup](https://www.figma.com/design/fYpBbbGhOBTcCBnHxCcrII/Vinilos?node-id=19-1425&t=G4BQvZohwxrU6u2e-4)
