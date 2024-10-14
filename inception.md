@@ -29,5 +29,5 @@ Describan cuál será la metodología o mecánica de trabajo que tendrán a lo l
 
 ## Historias de Usuario
 
-[HU05: Consultar listado de coleccionistas](https://github.com/Julianrvillamil/AppVynils/wiki/HU05:-Consultar-listado-de-coleccionistas)
-[HU06: Consultar la información detallada de coleccionista](https://github.com/Julianrvillamil/AppVynils/wiki/HU06:-Consultar-la-informaci%C3%B3n-detallada-de-coleccionista)
+* [HU05: Consultar listado de coleccionistas](https://github.com/Julianrvillamil/AppVynils/wiki/HU05:-Consultar-listado-de-coleccionistas)
+* [HU06: Consultar la información detallada de coleccionista](https://github.com/Julianrvillamil/AppVynils/wiki/HU06:-Consultar-la-informaci%C3%B3n-detallada-de-coleccionista)
