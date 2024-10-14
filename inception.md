@@ -33,3 +33,9 @@ Describan cuál será la metodología o mecánica de trabajo que tendrán a lo l
 * [HU06: Consultar la información detallada de coleccionista](https://github.com/Julianrvillamil/AppVynils/wiki/HU06:-Consultar-la-informaci%C3%B3n-detallada-de-coleccionista)
 * [HU07: Crear un Álbum](https://github.com/Julianrvillamil/AppVynils/wiki/HU07:-Crear-un-%C3%A1lbum)
 * [HU08: Asociar tracks con un Álbum](https://github.com/Julianrvillamil/AppVynils/wiki/HU08:-Asociar-tracks-con-un-%C3%A1lbum)
+
+
+***
+# Diseño de UX/UI 
+* [mockup/prototipo digital navegable](https://www.figma.com/proto/fYpBbbGhOBTcCBnHxCcrII/Vinilos?node-id=0-1&t=gSZORyYcmFFDlXnm-1)
+![image](https://github.com/user-attachments/assets/56249e5d-5b3f-4193-8376-7bf4eabc1fc6)
