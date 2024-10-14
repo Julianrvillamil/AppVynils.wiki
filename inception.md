@@ -29,4 +29,4 @@ Describan cuál será la metodología o mecánica de trabajo que tendrán a lo l
 
 ## Historias de Usuario
 
-[HU05]()
+[HU05](HU05: Consultar listado de coleccionistas)
