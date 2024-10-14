@@ -17,3 +17,4 @@
    - Definir una transición fluida entre las pantallas.
 
 ## Mockup
+[HU01-Mockup](https://www.figma.com/design/fYpBbbGhOBTcCBnHxCcrII/Vinilos?node-id=19-710&t=G4BQvZohwxrU6u2e-4)
