@@ -37,6 +37,8 @@ Describan cuál será la metodología o mecánica de trabajo que tendrán a lo l
 * [HU07: Crear un Álbum](https://github.com/Julianrvillamil/AppVynils/wiki/HU07:-Crear-un-%C3%A1lbum)
 * [HU08: Asociar tracks con un Álbum](https://github.com/Julianrvillamil/AppVynils/wiki/HU08:-Asociar-tracks-con-un-%C3%A1lbum)
 
+[Backlog](https://github.com/users/Julianrvillamil/projects/1/views/6?visibleFields=%5B"Title"%2C"Assignees"%2C140101983%2C139532965%2C"Status"%2C"Labels"%2C"Milestone"%5D&sortedBy%5Bdirection%5D=asc&sortedBy%5BcolumnId%5D=140101983&sortedBy%5Bdirection%5D=asc&sortedBy%5BcolumnId%5D=139532965)
+![image](https://github.com/user-attachments/assets/f165a1d9-50ae-4358-a558-216ebad329b5)
 
 ***
 # Diseño de UX/UI 
