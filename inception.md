@@ -25,9 +25,9 @@ Describan cuál será la metodología o mecánica de trabajo que tendrán a lo l
 * Cumplimiento de tareas: Se establecerán fechas límite claras para cada tarea, y se realizará un seguimiento regular durante las reuniones para asegurar que todos estén al día y que se resuelvan posibles impedimentos.
 ***
 # Enlace reunión
-Semana 1
+* Semana 1
 [Video reunión](https://youtu.be/z1YI3ZBoq40)
-Semana 2
+* Semana 2
 [Bitácora de la Reunió1.pdf](https://github.com/user-attachments/files/17454509/Bitacora.de.la.Reunio1.pdf)
 
 
