@@ -8,4 +8,4 @@
 [Estrategia pruebas](https://github.com/user-attachments/files/17613241/estrategia-pruebas.pdf)
 ---
 ## Diagrama de Arquitectura - Sprint 1
-![image](https://github.com/user-attachments/assets/318724d6-abb1-4c9c-aa7d-445d186ab480)
+![image](https://github.com/user-attachments/assets/4849a457-7030-4e27-9b82-f357f40c95fe)
