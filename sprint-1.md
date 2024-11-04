@@ -5,7 +5,7 @@
 ---
 [Bitacora de la Reunion W4](https://github.com/user-attachments/files/17612808/Bitacora.de.la.Reunio_w4.docx)
 ---
-[Estrategia pruebas](https://github.com/user-attachments/files/17613379/estrategia-pruebas.2.pdf)
+[Estrategia pruebas](https://github.com/user-attachments/files/17613418/estrategia-pruebas.9.pdf)
 ---
 ## Diagrama de Arquitectura - Sprint 1
 ![image](https://github.com/user-attachments/assets/4849a457-7030-4e27-9b82-f357f40c95fe)
