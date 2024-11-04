@@ -5,3 +5,4 @@
 ---
 [Bitacora de la Reunion W4](https://github.com/user-attachments/files/17612808/Bitacora.de.la.Reunio_w4.docx)
 ---
+## Diagrama de Arquitectura - Sprint 1
