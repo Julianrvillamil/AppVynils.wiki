@@ -2,5 +2,5 @@
 ---
 [Estrategia de pruebas y resultados](https://github.com/user-attachments/files/17794025/estrategia-pruebas.23.pdf)
 ---
-[Bitacora de la Reunion W6]()
+[Bitacora de la Reunion W6](https://github.com/user-attachments/files/17794088/Bitacora.de.la.Reunio_6.pdf)
 ---
