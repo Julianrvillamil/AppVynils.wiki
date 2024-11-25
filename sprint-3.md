@@ -1,4 +1,5 @@
 [Bitacora de la Reunion W7](https://github.com/user-attachments/files/17880152/Bitacora.de.la.Reunio_w7.pdf)
 ---
+[Retrospectiva Semana 7](https://miro.com/welcomeonboard/UUIxMlFZSkI0aTZUNmFaVzNaZGRPK21SQndaMjU1VkxBUXZjeXN1bkcyOWtvdDArMWhpVG43d3pKbXRBZGltclV5RkswOHppUDJjQ01GNkE3TjhHU3ZPVkcreUFjd0dnMTRqNEVPOU5nczJ2Z25SNWd3L2FnV290U2p5V3hYZVchZQ==?share_link_id=973535368397)
 
 
