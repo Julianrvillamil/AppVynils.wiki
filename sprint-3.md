@@ -11,6 +11,49 @@
 
 # Velocidad del equipo Sprint 3
 
+Vinilos Burndown Chart - Sprint 2 SemanasLista de todas las tareas (26 total):
 
+HU06 (9 tareas):
+1. Diseño UX/UI:
+   - Creación de interfaz usuario (detalle coleccionista)
+   - Definir layout
+2. Implementación API REST:
+   - Integración API detalle
+   - Definir modelo de datos
+   - Pruebas de integración
+3. Mostrar información:
+   - Mostrar información en pantalla
+   - Asegurar visualización responsive
+4. Pruebas:
+   - Pruebas de mostrado
+   - Pruebas de usabilidad
 
+HU07 (9 tareas):
+1. Diseño UX/UI:
+   - Creación de interfaz formulario álbum
+   - Definir layout formulario
+2. Implementación API REST:
+   - Integración API agregación álbum
+   - Asegurar validación datos
+   - Pruebas de integración
+3. Mostrar respuesta:
+   - Mostrar mensaje éxito
+   - Mostrar mensaje error
+4. Pruebas:
+   - Pruebas mensaje éxito
+   - Pruebas mensaje error
+
+HU08 (8 tareas):
+1. Diseño UX/UI:
+   - Creación interfaz agregar tracks
+   - Definir layout formulario tracks
+2. Implementación API REST:
+   - Integración API asociación tracks
+   - Pruebas de integración
+3. Actualización información:
+   - Refrescar listado tracks
+   - Asegurar visualización nuevo track
+4. Pruebas:
+   - Pruebas actualización listado
+   - Pruebas funcionalidad refresh
 
