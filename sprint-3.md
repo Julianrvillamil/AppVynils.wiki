@@ -77,6 +77,6 @@ HU08 (8 tareas):
 | 13              | 2                | 6                |
 | 14              | 0                | 0                |
 
-Diagrama BurnDown Sprint 3
+# Diagrama BurnDown Sprint 3
 
 ![image](https://github.com/user-attachments/assets/b3531d45-40d1-4e69-a136-3aaee014571b)
