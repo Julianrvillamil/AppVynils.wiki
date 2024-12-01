@@ -9,6 +9,8 @@
 # Diagrama de Arquitectura - Sprint 3
 ![image](https://github.com/user-attachments/assets/5c2384f8-0d63-4d57-a440-6d5170d94fc5)
 
+# Velocidad del equipo Sprint 3
+
 
 
 
