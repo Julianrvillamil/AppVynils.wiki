@@ -4,7 +4,7 @@
 
 [Bitacora de la Reunion W8](https://github.com/user-attachments/files/17953890/Bitacora.de.la.Reunio_w8.pdf)
 
-
+[Micro Optimizaciones Implementadas](Micro-Optimizaciones-Implementadas)
 
 ## Micro Optimizaciones Implementadas
 
