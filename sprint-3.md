@@ -10,6 +10,9 @@
 
 [Descripcion de buenas practicas usadas](Buenas-practicas-realizadas)
 
+[Screenshots de accesibilidad con AccessibilityScanner](https://github.com/user-attachments/files/17967789/results_AppVynills_2024-11-30-22_56_46.zip)
+
+
 # Diagrama de Arquitectura - Sprint 3
 ![image](https://github.com/user-attachments/assets/5c2384f8-0d63-4d57-a440-6d5170d94fc5)
 
