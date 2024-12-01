@@ -11,6 +11,8 @@
 
 # Velocidad del equipo Sprint 3
 
+Lista de todas las tareas (26 total):
+
 HU06 (9 tareas):
 1. Diseño UX/UI:
    - Creación de interfaz usuario (detalle coleccionista)
