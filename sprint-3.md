@@ -57,3 +57,19 @@ HU08 (8 tareas):
    - Pruebas actualización listado
    - Pruebas funcionalidad refresh
 
+| Días del sprint | Tareas planeadas | Tareas restantes |
+| --------------- | ---------------- | ---------------- |
+| 1               | 26               | 26               |
+| 2               | 24               | 26               |
+| 3               | 22               | 25               |
+| 4               | 20               | 24               |
+| 5               | 18               | 23               |
+| 6               | 16               | 20               |
+| 7               | 14               | 19               |
+| 8               | 12               | 16               |
+| 9               | 10               | 13               |
+| 10              | 8                | 11               |
+| 11              | 6                | 8                |
+| 12              | 4                | 6                |
+| 13              | 2                | 6                |
+| 14              | 0                | 0                |
