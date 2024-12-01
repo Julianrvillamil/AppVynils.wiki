@@ -11,8 +11,6 @@
 
 # Velocidad del equipo Sprint 3
 
-Vinilos Burndown Chart - Sprint 2 SemanasLista de todas las tareas (26 total):
-
 HU06 (9 tareas):
 1. Diseño UX/UI:
    - Creación de interfaz usuario (detalle coleccionista)
