@@ -6,6 +6,9 @@
 
 [Descripción de Micro Optimizaciones Implementadas](Micro-Optimizaciones-Implementadas)
 
+[Estrategia de pruebas y resultados](https://github.com/user-attachments/files/17967735/estrategia-pruebas-w78.pdf)
+
+
 # Diagrama de Arquitectura - Sprint 3
 ![image](https://github.com/user-attachments/assets/5c2384f8-0d63-4d57-a440-6d5170d94fc5)
 
